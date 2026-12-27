@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="01_Algoritma/01_Algoritma.csproj" />
+  <Project Path="02_Degiskenler_VeriTipleri/02_Degiskenler_VeriTipleri.csproj" Id="cea5ac39-ad5f-498c-ab85-232a8d00324d" />
+  <Project Path="03_Tur_Donusumleri/03_Tur_Donusumleri.csproj" Id="8f6bc341-8d9a-47d2-9940-268e70ddcfc1" />
+  <Project Path="04_Operatorler/04_Operatorler.csproj" Id="a62b2bd9-dd71-4f18-952c-26135ca2f24a" />
+  <Project Path="05_KararYapilari/05_KararYapilari.csproj" Id="48ac01d6-54f9-454c-a1d8-98bb37009dd3" />
+</Solution>
