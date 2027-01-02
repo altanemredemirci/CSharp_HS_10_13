@@ -18,8 +18,8 @@
 
             //** Mod Alma(%): Bölme işlemi sonucunda kalanı verir.
 
-            //Console.WriteLine(10%3);
-            //Console.WriteLine(10%4);
+            //Console.WriteLine(10 % 3);
+            //Console.WriteLine(10 % 4);
 
             #endregion
 
@@ -56,10 +56,10 @@
 
             //int sayi = 5; //atama operatörü = 'dir.
 
-            //sayi = sayi + 5;  sayi += 5;
-            //sayi = sayi - 5;  sayi -= 5;
-            //sayi = sayi * 5;  sayi *= 5;
-            //sayi = sayi / 5;  sayi /= 5;
+            //sayi = sayi + 5; sayi += 5;
+            //sayi = sayi - 5; sayi -= 5;
+            //sayi = sayi * 5; sayi *= 5;
+            //sayi = sayi / 5; sayi /= 5;
 
             #endregion
 
@@ -104,7 +104,7 @@
             //bool sonuc5 = a == b;
             //bool sonuc6 = a != b;
 
-            //Console.WriteLine(sonuc);
+            //Console.WriteLine(sonuc6);
 
 
             #endregion
@@ -131,7 +131,7 @@
             //Console.WriteLine("Şifre:");
             //string sifre = Console.ReadLine();
 
-            ////Giriş işleminin başarılı olması için hem username hemde password eşleşmelidir.
+            //////Giriş işleminin başarılı olması için hem username hemde password eşleşmelidir.
 
             //bool giris = kullaniciAdi == username && sifre == password ? true : false;
 
@@ -203,15 +203,15 @@
             //ToUpper():string değeri büyük harfe çevirir.
 
 
-            Console.WriteLine("Cinsiyet:");
-            string cinsiyet = Console.ReadLine().ToLower();
+            //Console.WriteLine("Cinsiyet:");
+            //string cinsiyet = Console.ReadLine().ToLower();
 
-            Console.WriteLine("Yaş:");
-            int yas = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Yaş:");
+            //int yas = Convert.ToInt32(Console.ReadLine());
 
-            bool sonuc = (cinsiyet == "kadın" && yas>=25) || (cinsiyet == "erkek" && yas>=18) ? true : false;
+            //bool sonuc = (cinsiyet == "kadın" && yas >= 25) || (cinsiyet == "erkek" && yas >= 18) ? true : false;
 
-            Console.WriteLine("Ehliyet alabilir:"+sonuc);
+            //Console.WriteLine("Ehliyet alabilir:" + sonuc);
 
             #endregion
 

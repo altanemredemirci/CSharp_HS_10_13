@@ -25,7 +25,7 @@
 
 
 
-            //Console.WriteLine("ALTAN EMRE DEMİRCİ");
+            Console.WriteLine("ALTAN EMRE DEMİRCİ");
 
             /*
              * Bir yazılım dilinde farklı platformlara uygulamalar geliştirilebilir.(Oyun,Masaüstü Uyg., Web Uyg., Makine öğrenmesi, IOT, vb)
@@ -37,6 +37,8 @@
              * 
              */
 
+
+            //Yazılım - Frontend(Html,Css,JS-ReactJs VueJS NextJs) - Backend (C# - Java - Python - PHP)
 
             //Console.WriteLine("C#");
 
@@ -59,7 +61,7 @@
             //Evden Akademiye Gelme Algoritması
             1-Başla
             2-Evden Çık.
-            3-Asansör Mü? Merdiven Mi? A->4 M->11
+            3-Asansör Mü? Merdiven Mi? A->4 M->11 //if else
             4-Asansör Katta Mı? T->6 F->5   //Karar Yapısı(if/else)
             5-Asansörü Çağır -> 4           //Loop-Döngü(while,for,dowhile,foreach)
             6-Asansöre Bin

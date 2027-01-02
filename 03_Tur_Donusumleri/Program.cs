@@ -11,7 +11,7 @@
             //İki kardeşin yaşları toplamını ekrana yazdırınız.
 
             //Console.WriteLine("1.Kardeşin Yaşı:");
-            //int yas1 = Convert.ToInt32("Console.ReadLine()"); //Console.ReadLine() metodu ile string gelen değeri int tipine dönüştürmeliyiz.
+            //short yas1 = Convert.ToInt16(Console.ReadLine()); //Console.ReadLine() metodu ile string gelen değeri int tipine dönüştürmeliyiz.
 
 
             //Console.WriteLine("2.Kardeşin Yaşı:");
@@ -34,13 +34,14 @@
 
             //Console.WriteLine("Sonuç:" + toplam);
 
-            //Console.WriteLine($"Sonuç:{toplam}");
+            //Console.WriteLine($"Sonuç:{toplam}"); //String içerisine kod yerleştirmek için kullanılır.
 
 
             // ****** SAYISAL TİPİ STRING TİPE DÖNÜŞTÜRME ******
 
             //int sayi = 100;
 
+            ////string sonuc = Convert.ToString(sayi);
             //string sonuc = sayi.ToString();
             #endregion
 
@@ -54,7 +55,7 @@
 
             //BOXING
 
-            //double sayi = 10;
+            //double sayi = 10.5;
 
             //int sayi2 = (int)sayi; //Büyük veri tipi içindeki değerin küçük bir değer olduğunu boxing yöntemi ile belirttim.
 

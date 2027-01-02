@@ -4,7 +4,6 @@
     {
         static void Main(string[] args)
         {
-
             //Konsol ekranına bir şey yazdırmak için Console.WriteLine() komutu kullanılır.
 
             //*** Yazılım dillerinde küçük harf BÜYÜK harf duyarlılığı vardır.
@@ -38,8 +37,6 @@
             *LowerCase = adsoyad;
             *PascalCase= AdSoyad;
 
-
-
              */
 
             //string sayi1 = "10";
@@ -52,7 +49,12 @@
             //int sayi = 10; //int max 10 basamaklı sayıları tutar.
             //long tc = 12345678909;
 
-            //int sayi1 = 10;
+            //Console.WriteLine(sayi);
+
+            //int sayi1 = 10; //Değişken tanımlama
+
+            //sayi1 = 100; //Değişken değerini revize ettik
+
             //int sayi2 = 20;
 
             //Console.WriteLine(sayi1 + sayi2);
@@ -65,7 +67,7 @@
             //decimal sayi2 = 10.5m;
 
 
-            //Console.WriteLine(10.5);
+            //Console.WriteLine(sayi2);
 
             /*
              **** VERİ TİPLERİ ****
@@ -96,6 +98,8 @@
 
              */
 
+            //string ad = "Altan"; // String
+            //char harf = 'A';    
 
             //int sonuc = 10 + 5;
             //bool sonuc2 = 10 > 5;
@@ -103,15 +107,12 @@
             //Console.WriteLine(sonuc2);
 
             //string username = "altanemre";
-            //string password = "123";
 
             //Console.WriteLine("Kullanıcı Adı:");
             //string kullaniciAdi = Console.ReadLine();
 
-            //Console.WriteLine("Şifre:");
-            //string sifre = Console.ReadLine();
 
-            //bool sonuc = kullaniciAdi == username;
+            //bool sonuc = kullaniciAdi == username; // int sayi=5
 
             //Console.WriteLine(sonuc);
 
@@ -120,14 +121,14 @@
             //{
             //    int sayi = 10;
             //    Console.WriteLine(sayi);
-
             //}
             //Console.WriteLine(sayi);
 
 
 
             //Daha geniş kapsamlı alanda tanımlanan değişken kendi içerisindeki her yerde kullanılabilir.
-            //{
+
+            //{ 
             //    int sayi = 10;
             //    {
             //        Console.WriteLine(sayi);
@@ -140,27 +141,25 @@
 
 
 
-            {
-                int sayi = 10; //Değişken tanımlama
+            //{
+            //    int sayi = 10; //Değişken tanımlama
 
-                sayi = 30; //Değişken değerini revize etme
-            }
-            {
-                int sayi = 20;
-            }
+            //    sayi = 30; //Değişken değerini revize etme
+            //}
+            //{
+            //    int sayi = 20;
+            //}
 
             //Console.WriteLine(sayi);
 
 
 
             //int sayi1 = 10;
-            //int sayi2 = 5;
+            //double sayi2 = 3;
 
             //double sonuc = sayi1 / sayi2; //sayılar int olması sebebiyle sonuc tam sayı çıkar.
 
             //Console.WriteLine(sonuc);
-
-
 
 
             //int sayi1 = 10;
@@ -175,12 +174,10 @@
             //*CONSTANT: const Sabit veri anlamına gelir.
 
 
+            //const double pi = 3.14;
+            //pi = 3; //değişken değeri revize oluyor. const tanımlı değer değiştirilemez.
 
-
-           //const double pi = 3.14;
-           // pi = 3; //değişken değeri revize oluyor. const tanımlı değer değiştirilemez.
-
-           // Console.WriteLine(pi);
+            //Console.WriteLine(pi);
 
 
         }
